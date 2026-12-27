@@ -145,6 +145,40 @@ body {
     background-color: #8b8175;
     color: white;
 }
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.feature-card {
+    background-color: #eeebe6;
+    padding: 50px 20px;
+    border: 1px solid #e2ddd5;
+    transition: 0.3s;
+}
+.feature-card:hover {
+    background-color: #e5dfd6;
+    transform: translateY(-5px);
+}
+.feature-card h3 {
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.feature-card p {
+    color:#77716a;
+    font-size: 14px;
+}
+@media (max-width: 700px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+    .closet-home h1 {
+        font-size: 34px;
+        letter-spacing: 4px;
+    }
+}
+
 
 
 
